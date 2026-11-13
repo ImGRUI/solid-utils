@@ -1,0 +1,6 @@
+{
+  "key.category.solid-utils.keybinds": "Solid Utils",
+
+  "key.solid-utils.disconnect": "Отключится от мира/сервера",
+  "key.solid-utils.toggleVsync": "Вкл/Выкл Vsync"
+}

@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "solid-utils",
+	"version": "${version}",
+	"name": "Solid Utils",
+	"description": "Adds features suggested by SolidLeader",
+	"authors": [
+		"ImGRUI"
+	],
+	"contact": {
+		"issues": "https://github.com/ImGRUI/solid-utils/issues",
+		"sources": "https://github.com/ImGRUI/solid-utils"
+	},
+	"license": "LGPLv3",
+	"icon": "assets/solid-utils/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"me.imgrui.solidutils.SolidUtils"
+		]
+	},
+	"mixins": [
+		"solid-utils.mixins.json"
+	],
+	"depends": {
+		"fabricloader": "*",
+		"minecraft": "~26.3",
+		"fabric-api": "*"
+	}
+}

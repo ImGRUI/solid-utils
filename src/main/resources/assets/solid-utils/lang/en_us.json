@@ -1,0 +1,6 @@
+{
+  "key.category.solid-utils.keybinds": "Solid Utils",
+
+  "key.solid-utils.disconnect": "Disconnect from world/server",
+  "key.solid-utils.toggleVsync": "Toggle Vsync"
+}
