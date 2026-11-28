@@ -1,6 +1,20 @@
 {
   "key.category.solid-utils.keybinds": "Solid Utils",
 
+  "solid-utils.notification.borderChanged": "Бордер изменился!",
+  "solid-utils.notification.borderChanging": "Бордер изменяется!",
+
+  "solid-utils.category.border": "Border Checker",
+  "solid-utils.category.border.enabled": "Вкл",
+  "solid-utils.category.border.enabled.description": "Переключает все функции Border Checker. Переключение onJoin и Dynamic выключает только уведомление, а эта настройка вырубает, кроме прочего, запись на диске.",
+  "solid-utils.category.border.onJoin": "На входе",
+  "solid-utils.category.border.dynamic": "Динамически",
+  "solid-utils.category.border.listType": "Тип списка",
+  "solid-utils.category.border.list": "Список серверов с вкл Border Checker",
+  "solid-utils.category.border.notificationVolume": "Громкость уведомления бордера",
+
   "key.solid-utils.disconnect": "Отключится от мира/сервера",
-  "key.solid-utils.toggleVsync": "Вкл/Выкл Vsync"
+  "key.solid-utils.toggleVsync": "Вкл/Выкл Vsync",
+
+  "sound.solid-utils:border_changed": "Ты думал тут что-то будет?"
 }

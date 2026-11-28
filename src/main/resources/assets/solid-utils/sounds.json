@@ -1,0 +1,6 @@
+{
+  "border_changed": {
+    "subtitle": "sound.solid-utils:border_changed",
+    "sounds": ["solid-utils:border_changed"]
+  }
+}

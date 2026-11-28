@@ -17,6 +17,9 @@
 	"entrypoints": {
 		"main": [
 			"me.imgrui.solidutils.SolidUtils"
+		],
+		"modmenu": [
+			"me.imgrui.solidutils.config.ModMenuIntegration"
 		]
 	},
 	"mixins": [
@@ -25,6 +28,7 @@
 	"depends": {
 		"fabricloader": "*",
 		"minecraft": "~26.3",
-		"fabric-api": "*"
+		"fabric-api": "*",
+		"voxy": "*"
 	}
 }

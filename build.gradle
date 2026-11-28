@@ -25,6 +25,14 @@ dependencies {
 
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	implementation "maven.modrinth:sodium:${project.sodium}"
+
+	implementation "maven.modrinth:voxy:${project.voxy}"
+
+	implementation "maven.modrinth:yacl:${project.yacl}"
+
+	implementation "maven.modrinth:modmenu:${project.mod_menu}"
 }
 
 processResources {
